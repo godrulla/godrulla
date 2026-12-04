@@ -1,30 +1,26 @@
 # Armando Diaz Silverio
 
-**Dominican entrepreneur & builder based in Punta Cana.**
+I build AI automations and agents that take repetitive work off sales and operations teams.
 
-Founder of [Exxede Investments](https://exxede.dev) | [ReppingDR](https://reppingdr.com) | Prolici | Exxede.dev
+I spent 20 years in sales and business development in the Caribbean, mostly in hospitality, travel and real estate. Along the way I taught myself to build the tools I needed: CRMs, lead pipelines and AI agents that now run parts of my own businesses. I've used Linux since 2016 and I build with Claude Code every day.
 
-I build products at the intersection of AI, Caribbean markets, and underserved communities. Most of my open-source work comes from real business problems I've encountered building companies in the Dominican Republic.
+### Selected projects
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| [morning-briefing](https://github.com/godrulla/morning-briefing) | Every morning, pulls my calendar, GitHub activity and important emails into one summary email | Python |
+| [exxede-agents](https://github.com/godrulla/exxede-agents) | Organizes a team of specialized Claude agents and sends each task to the right one | Python, Claude API |
+| [voice-claude-assistant](https://github.com/godrulla/voice-claude-assistant) | Talk to Claude hands-free: wake word, speech-to-text and spoken replies | Python, Whisper |
+| [workflow-hub](https://github.com/godrulla/workflow-hub) | A macOS command center that runs my daily operations workflows and AI agents | Python, macOS |
+| [appalia](https://github.com/godrulla/appalia) | Lets neighborhood stores (colmados) in the DR take orders over WhatsApp | Python, FastAPI, PostGIS, Claude |
+| [vlitz-ai](https://github.com/godrulla/vlitz-ai) | AI video generation app with built-in payments | TypeScript, React, Google Veo, Stripe, Tauri |
 
-### Featured Projects
+I also build private platforms for my own businesses (ReppingDR real estate, Grandioso tours), including a custom CRM and sales pipeline.
 
-| Project | What It Does | Stack |
-|---------|-------------|-------|
-| [**exxede-diy**](https://github.com/godrulla/exxede-diy) | AI web dev platform for Spanish-speaking developers | Remix, WebContainers, 15+ AI providers |
-| [**vlitz-ai**](https://github.com/godrulla/vlitz-ai) | AI video generation with Google Veo 3.0 | React, Stripe, Tauri, Capacitor |
-| [**globe-news**](https://github.com/godrulla/globe-news) | 3D geospatial news visualization | Three.js, Next.js, WebSocket |
-| [**whatsopi**](https://github.com/godrulla/whatsopi) | WhatsApp-first platform for informal economies | React PWA, Voice UI, i18n |
-| [**exxede-agents**](https://github.com/godrulla/exxede-agents) | Multi-agent AI orchestration system | Python, Claude API |
-| [**infinitetalk**](https://github.com/godrulla/infinitetalk) | AI video dubbing with lip-sync | PyTorch, Diffusers |
+### Tools I use
 
-### Other Open Source
+Python · TypeScript · React / Next.js · FastAPI · Claude API · Claude Code · MCP · Git · Linux · HubSpot · Salesforce
 
-[appalia](https://github.com/godrulla/appalia) | [imagineer](https://github.com/godrulla/imagineer) | [voice-claude-assistant](https://github.com/godrulla/voice-claude-assistant) | [morning-briefing](https://github.com/godrulla/morning-briefing) | [workflow-hub](https://github.com/godrulla/workflow-hub) | [exxede-platform](https://github.com/godrulla/exxede-platform) | [allma](https://github.com/godrulla/allma) | [armando-portfolio](https://github.com/godrulla/armando-portfolio) | [bereal-realtors](https://github.com/godrulla/bereal-realtors) | [prolici](https://github.com/godrulla/prolici)
+### Contact
 
----
-
-**Tech I work with:** TypeScript, Python, React, Next.js, Flutter, Three.js, FastAPI, Firebase, Stripe, Claude API, Tauri
-
-**Location:** Punta Cana, Dominican Republic
+[LinkedIn](https://www.linkedin.com/in/armandodiazsilverio/) · armandodiazsilverio@gmail.com · English & Spanish
